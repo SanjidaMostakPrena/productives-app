@@ -20,7 +20,7 @@ const Navbar = () => {
         <NavLink to='/Apps'>Apps</NavLink>
       </li>
       <li>
-        <NavLink to='/Install'>Installation</NavLink>
+        <NavLink to='/Installation'>Installation</NavLink>
       </li>
       </ul>
     </div>
