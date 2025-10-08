@@ -1,0 +1,218 @@
+[
+  {
+    "image": "/images/apps/socialchat.png",
+    "title": "SocialChat Pro",
+    "companyName": "Connect Global Inc.",
+    "id": 1,
+    "description": "The ultimate platform for connecting with friends, family, and new people around the world. Secure, fast, and feature-rich messaging.",
+    "size": 75,
+    "reviews": 12890,
+    "ratingAvg": 4.5,
+    "downloads": 5800000,
+    "ratings": [
+      { "name": "1 star", "count": 1200 },
+      { "name": "2 star", "count": 890 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 3800 },
+      { "name": "5 star", "count": 4500 }
+    ]
+  },
+  {
+    "image": "/images/apps/taskmanager.png",
+    "title": "ProTask Manager",
+    "companyName": "Productivity Hub LLC",
+    "id": 2,
+    "description": "Organize your life, manage projects, and conquer your to-do list with a simple and powerful interface.",
+    "size": 42,
+    "reviews": 8500,
+    "ratingAvg": 4.8,
+    "downloads": 3200000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 150 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 2850 },
+      { "name": "5 star", "count": 5000 }
+    ]
+  },
+  {
+    "image": "/images/apps/fitjourney.png",
+    "title": "FitJourney Tracker",
+    "companyName": "Health & Wellness Corp",
+    "id": 3,
+    "description": "Your personal fitness companion for tracking workouts, monitoring nutrition, and achieving health goals.",
+    "size": 95,
+    "reviews": 22300,
+    "ratingAvg": 4.2,
+    "downloads": 8900000,
+    "ratings": [
+      { "name": "1 star", "count": 2100 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 4000 },
+      { "name": "4 star", "count": 7000 },
+      { "name": "5 star", "count": 7700 }
+    ]
+  },
+  {
+    "image": "/images/apps/codingpal.png",
+    "title": "CodingPal IDE",
+    "companyName": "DevTools Central",
+    "id": 4,
+    "description": "A lightweight mobile IDE for coding on the go. Supports multiple languages and cloud sync.",
+    "size": 150,
+    "reviews": 1500,
+    "ratingAvg": 4.9,
+    "downloads": 950000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 70 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 1000 }
+    ]
+  },
+  {
+    "image": "/images/apps/foodexplorer.png",
+    "title": "Food Explorer",
+    "companyName": "Culinary Tech",
+    "id": 5,
+    "description": "Discover new restaurants, read and write reviews, and find the perfect dish near you.",
+    "size": 60,
+    "reviews": 15600,
+    "ratingAvg": 4.1,
+    "downloads": 4100000,
+    "ratings": [
+      { "name": "1 star", "count": 1800 },
+      { "name": "2 star", "count": 1600 },
+      { "name": "3 star", "count": 3500 },
+      { "name": "4 star", "count": 4500 },
+      { "name": "5 star", "count": 4200 }
+    ]
+  },
+  {
+    "image": "/images/apps/mindfocus.png",
+    "title": "MindFocus Meditation",
+    "companyName": "Serenity Apps",
+    "id": 6,
+    "description": "Guided meditations and relaxing sounds to reduce stress and improve mental clarity.",
+    "size": 88,
+    "reviews": 9900,
+    "ratingAvg": 4.7,
+    "downloads": 6500000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 220 },
+      { "name": "4 star", "count": 2500 },
+      { "name": "5 star", "count": 7000 }
+    ]
+  },
+  {
+    "image": "/images/apps/pocketfinance.png",
+    "title": "PocketFinance",
+    "companyName": "Wealth Management Tools",
+    "id": 7,
+    "description": "Track your expenses, set budgets, and achieve financial freedom with our intuitive money manager.",
+    "size": 30,
+    "reviews": 7100,
+    "ratingAvg": 4.6,
+    "downloads": 2800000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 250 },
+      { "name": "4 star", "count": 1600 },
+      { "name": "5 star", "count": 5000 }
+    ]
+  },
+  {
+    "image": "/images/apps/travelbuddy.png",
+    "title": "TravelBuddy",
+    "companyName": "GlobeTrek Solutions",
+    "id": 8,
+    "description": "Plan your trips, book flights, and discover local gems with the best travel companion app.",
+    "size": 110,
+    "reviews": 18500,
+    "ratingAvg": 4.3,
+    "downloads": 9200000,
+    "ratings": [
+      { "name": "1 star", "count": 1500 },
+      { "name": "2 star", "count": 1300 },
+      { "name": "3 star", "count": 3700 },
+      { "name": "4 star", "count": 5500 },
+      { "name": "5 star", "count": 6500 }
+    ]
+  },
+  {
+    "image": "/images/apps/artstudio.png",
+    "title": "ArtStudio Mobile",
+    "companyName": "Creative Tools Inc.",
+    "id": 9,
+    "description": "Professional drawing and design tools for artists, with layers, brushes, and import/export features.",
+    "size": 250,
+    "reviews": 6000,
+    "ratingAvg": 4.7,
+    "downloads": 1500000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 1800 },
+      { "name": "5 star", "count": 3900 }
+    ]
+  },
+  {
+    "image": "/images/apps/flashlearn.png",
+    "title": "FlashLearn",
+    "companyName": "EduTech Innovations",
+    "id": 10,
+    "description": "The smart flashcard app for efficient studying, test preparation, and long-term memory retention.",
+    "size": 55,
+    "reviews": 11000,
+    "ratingAvg": 4.4,
+    "downloads": 7500000,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 3500 },
+      { "name": "5 star", "count": 3200 }
+    ]
+  },
+  {
+    "image": "/images/apps/gamemania.png",
+    "title": "Game Mania Arcade",
+    "companyName": "Pixel Play Studios",
+    "id": 11,
+    "description": "A collection of classic arcade games with modern graphics and global leaderboards.",
+    "size": 180,
+    "reviews": 35000,
+    "ratingAvg": 4.0,
+    "downloads": 12000000,
+    "ratings": [
+      { "name": "1 star", "count": 4000 },
+      { "name": "2 star", "count": 3500 },
+      { "name": "3 star", "count": 8000 },
+      { "name": "4 star", "count": 10000 },
+      { "name": "5 star", "count": 9500 }
+    ]
+  },
+  {
+    "image": "/images/apps/weatherpro.png",
+    "title": "WeatherPro Forecast",
+    "companyName": "Atmosphere Data Co.",
+    "id": 12,
+    "description": "Accurate, real-time weather forecasts with beautiful widgets and severe weather alerts.",
+    "size": 25,
+    "reviews": 14000,
+    "ratingAvg": 4.6,
+    "downloads": 5500000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 3500 },
+      { "name": "5 star", "count": 9500 }
+    ]
+  }
+]

@@ -5,7 +5,7 @@ import playstoreLogo from '../../assets/playstore.png';
 
 const Banner = () => {
   return (
-    <section className="text-center py-20 bg-[#D2D2D2] mb-12 shadow-inner">
+    <section className="text-center py-20 bg-[#D2D2D2] mb-12 ">
 
   
       <h1 className="text-5xl font-extrabold text-gray-900 mb-4">
