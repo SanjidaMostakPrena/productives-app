@@ -1,13 +1,12 @@
-
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
 import Banner1 from '../Components/Banner1/Banner1';
 import useAllApps from '../hooks/useAllApps';
 import AppCard from '../Components/AppCard';
+import appimg from '../../public/assets/App-Error.png';
 
 const Allapp = () => {
   const { appCards } = useAllApps();
-  const [search, setsearch] = useState('');
+  const [search, setSearch] = useState(''); 
 
   const term = search.trim().toLowerCase();
 
@@ -18,6 +17,42 @@ const Allapp = () => {
           .includes(term)
       )
     : appCards;
+
+  if (searchapps.length === 0) {
+    return (
+      <div>
+        <div className="flex justify-between mb-4 mt-6">
+          <h1 className="font-semibold text-2xl">
+            All Apps{' '}
+            <span className="text-sm text-gray-500">
+              ({searchapps.length}) APP Found
+            </span>
+          </h1>
+          <label className="input">
+            <input
+              value={search}
+              onChange={e => setSearch(e.target.value)}
+              type="search"
+              placeholder="Search Apps"
+              className="input input-bordered w-full max-w-xs"
+            />
+          </label>
+        </div>
+
+        <div className="bg-amber-50 min-h-screen flex flex-col justify-center items-center text-center">
+          <img className="max-w-3/12" src={appimg} alt="Not Found" />
+          <div className="text-center mt-4">
+            <h1 className="text-4xl md:text-6xl font-bold text-blue-700">
+              Oops, app not found!
+            </h1>
+            <p className="mt-5 text-gray-500">
+              The app you are searching for is not available.
+            </p>
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div>
@@ -31,10 +66,10 @@ const Allapp = () => {
         <label className="input">
           <input
             value={search}
-            onChange={e => setsearch(e.target.value)}
+            onChange={e => setSearch(e.target.value)} 
             type="search"
             placeholder="Search"
-            className="input  input-bordered w-full max-w-xs"
+            className="input input-bordered w-full max-w-xs"
           />
         </label>
       </div>

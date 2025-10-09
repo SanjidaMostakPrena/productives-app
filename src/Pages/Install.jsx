@@ -262,13 +262,13 @@ const Install = () => {
 
 
        <label className='flex items-center text-sm'>
-          <span className='font-medium mr-2 whitespace-nowrap text-gray-600'>Sort by:</span>
+          <span className='font-medium mr-2 whitespace-nowrap text-gray-600'></span>
           <select
-            className='select select-sm border-gray-300 rounded-lg text-sm appearance-none pr-8 cursor-pointer shadow-sm hover:border-gray-400 focus:ring-2 focus:ring-blue-500'
+            className='select select-sm  rounded-lg text-sm appearance-none pr-8 cursor-pointer '
             value={sortOrder}
             onChange={e => setSortOrder(e.target.value)}
           >
-            <option value="none">Default Order</option>
+            <option value="none">Sort By Size</option>
             <option value="size-desc">Size: High → Low</option>
             <option value="size-asc">Size: Low → High</option>
           </select>
@@ -277,66 +277,35 @@ const Install = () => {
 
 
       <div className='space-y-4'>
-        {sortedList.map((p) => (
-          <div
-            key={p.id}
+      {sortedList.map((p) => (
+  <div key={p.id} className="flex items-center justify-between p-4 border border-gray-200 rounded-lg bg-white shadow-sm cursor-pointer hover:bg-gray-50 transition ease-in-out">
+    
+    <div className="flex items-center flex-grow min-w-0">
+      <div className="w-12 h-12 rounded-xl overflow-hidden flex-shrink-0 mr-4">
+        <img src={`/images/${p.image}`} alt={p.title} className="w-full h-full object-cover" />
+      </div>
 
-            onClick={() => handleCardClick(p.id)}
+      <div className="flex flex-col truncate">
+        <h3 className="font-medium text-lg text-gray-800 hover:text-blue-600 transition truncate">{p.title}</h3>
+        <div className="flex flex-wrap items-center text-xs text-gray-500 mt-1">
+          <span className="mr-3 flex items-center"><span className="text-yellow-500">⭐</span> {p.ratingAvg}</span>
+          <span className="mr-3 text-gray-300 hidden sm:inline">|</span>
+          <span className="mr-3 flex items-center"><span className="text-green-500">⬇</span> {p.downloads}M</span>
+          <span className="mr-3 text-gray-300 hidden sm:inline">|</span>
+          <span className="text-gray-600 font-medium flex items-center"><span className="text-blue-500"></span> {p.size}</span>
+        </div>
+      </div>
+    </div>
 
-            className="flex items-center justify-between p-4 border border-gray-200 rounded-lg bg-white shadow-sm cursor-pointer hover:bg-gray-50 transition ease-in-out"
-          >
+    <button
+      onClick={(e) => { e.stopPropagation(); handleUninstall(p.id); }}
+      className="bg-green-500 hover:bg-green-600 text-white font-semibold py-2 px-4 rounded-lg transition duration-200 min-w-[100px] shadow-md"
+    >
+      Uninstall
+    </button>
+  </div>
+))}
 
-            <div className="flex items-center flex-grow min-w-0">
-
-              <div className="w-12 h-12 bg-blue-500/10 border border-blue-600/20 rounded-xl flex-shrink-0 mr-4 flex items-center justify-center">
-
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-app-window text-blue-600">
-                  <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
-                  <line x1="3" x2="21" y1="9" y2="9" />
-                  <line x1="8" x2="8" y1="6" y2="6" />
-                  <line x1="12" x2="12" y1="6" y2="6" />
-                </svg>
-              </div>
-
-
-              <div className='flex flex-col truncate'>
-                <h3 className="font-medium text-lg text-gray-800 hover:text-blue-600 transition truncate">{p.title}</h3>
-                 <div className='flex flex-wrap items-center text-xs text-gray-500 mt-1'>
-
-                   <span className='mr-3 flex items-center'>
-                    <span className='text-yellow-500'>⭐</span> {p.ratingAvg}
-                  </span>
-                  <span className='mr-3 text-gray-300 hidden sm:inline'>|</span>
-
-                  <span className='mr-3 flex items-center'>
-                    <span className='text-green-500'>⬇</span> {p.downloads}M                  </span>
-                  <span className='mr-3 text-gray-300 hidden sm:inline'>|</span>
-                  {/* Size */}
-                  <span className='text-gray-600 font-medium flex items-center'>
-                    <span className='text-blue-500'>💾</span> {p.size}
-                  </span>
-                </div>
-              </div>
-            </div>
-
-
-            <button
-
-              onClick={(e) => {
-                e.stopPropagation();
-                handleUninstall(p.id);
-              }}
-              className="bg-green-500 hover:bg-green-600 text-white font-semibold py-2 px-4 rounded-lg transition duration-200 min-w-[100px] shadow-md"
-            >
-              Uninstall
-            </button>
-          </div>
-        ))}
-
-
-        {installList.length === 0 && (
-          <p className='text-center text-gray-500 py-10'>You have no apps installed.</p>
-        )}
       </div>
 
       <ToastContainer />

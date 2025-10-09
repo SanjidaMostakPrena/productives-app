@@ -26,7 +26,7 @@ const Navbar = () => {
       </li>
       </ul>
     </div>
-     <Link to="Home" className="btn btn-ghost text-lg flex items-center ">
+     <Link to="Home" className="btn btn-ghost  flex items-center ">
       <img src={logo} alt="HERO.IO Logo" className="w-8 h-8 rounded-full" />
       HERO.IO
     </Link>

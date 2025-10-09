@@ -5,11 +5,11 @@ import playstoreLogo from '../../../public/assets/playstore.png';
 import hero from '../Banner/hero.png'
 const Banner = () => {
   return (
-    <section className="text-center  bg-[#D2D2D2]">
+    <section className="text-center  bg-[#D2D2D2] ">
 
   
-      <h1 className="text-5xl font-extrabold text-gray-900 mb-4">
-        We Build<br /> <span className="text-[purple]">Productive </span>Apps
+      <h1 className="text-5xl font-extrabold text-gray-900 mb-4 ">
+        We Build<br /> <span className="text-[blue]">Productive </span>Apps
       </h1>
 
       
