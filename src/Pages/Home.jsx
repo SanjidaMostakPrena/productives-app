@@ -3,7 +3,6 @@ import Banner from "../Components/Banner/Banner.jsx";
 import useAllApps from "../hooks/useAllApps.js";
 import { Link } from "react-router-dom";
 import AppCard from "../Components/AppCard.jsx";
-
 const Home = () => {
   
   const {appCards = []} = useAllApps()
