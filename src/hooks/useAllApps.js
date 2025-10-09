@@ -14,7 +14,7 @@ const useAllApps =()=>{
         .finally(()=>setLoading(false))
     }
     )
-    return{appCards,loading,error}
+    return{appCards,loading,error}     
 }
 
 
