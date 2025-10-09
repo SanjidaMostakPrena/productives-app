@@ -1,22 +1,33 @@
-import React from 'react';
-import Banner from '../Components/Banner/Banner.jsx';
-import Built from '../Components/Built/Built.jsx';
-import { useLoaderData } from 'react-router-dom'; 
+import React from "react";
+import Banner from "../Components/Banner/Banner.jsx";
+import useAllApps from "../hooks/useAllApps.js";
+import { Link } from "react-router-dom";
+import AppCard from "../Components/AppCard.jsx";
 
 const Home = () => {
-  const products = useLoaderData(); 
-
-  const statData = [
-    { title: "Total Downloads", value: "29.6M", label: "21% more than last month" },
-    { title: "Total Reviews", value: "906K", label: "46% more than last month" },
-    { title: "Active Apps", value: "132+", label: "31 more will Launch" },
-  ];
+  
+  const {appCards = []} = useAllApps()
+  
+  const featuredApps =appCards.slice(0,8)
+  console.log(appCards);
 
   return (
-    <div>
-      <Banner />
-      <Built title="Trusted by Millions, Built for You" stats={statData} />
+    <div className="">
+       <Banner></Banner>
+        <div className="text-center justify-center mb-2 ">
+            <h1 className='text-[#001931] font-bold text-[40px]'>Trending Apps</h1>
+            <p className='text-[#627382] text-[20px] '>Explore All Trending Apps on the Market developed by us</p>
+        </div>
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        {featuredApps.map(app => (
+          <AppCard key={app.id} app={app} />
+        ))}
+      </div>
+      <div className="text-center justify-center mt-6 py-6">
+        <Link to='apps' className='btn text-white w-[145px] p-2  bg-linear-to-bl from-violet-500 to-fuchsia-500'>Show All</Link>
+      </div>
     </div>
+
   );
 };
 

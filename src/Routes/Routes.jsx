@@ -1,54 +1,29 @@
-// import { createBrowserRouter } from "react-router-dom";
-// import MainLayout from "../Layouts/MainLayout"; 
-// import Home from "../Pages/Home";
-// import Apps from "../Pages/Apps";
-// import Install from "../Pages/Install";
-
-// const router = createBrowserRouter([
-//   {
-//     path: "/",
-//     element: <MainLayout />, 
-//     children: [
-//       {
-//         path: "/Home", 
-//         element: <Home />,
-//         loader:()=> fetch('./Appdata.json')
-//       },
-//       {
-//         path: "/apps",
-//         element: <Apps />,
-//       },
-//       {
-//         path: "/installation",
-//         element: <Install />,
-//       },
-//     ],
-//   },
-// ]);
-
-// export default router;
 import { createBrowserRouter } from "react-router-dom";
 import MainLayout from "../Layouts/MainLayout"; 
 import Home from "../Pages/Home";
-import Apps from "../Pages/Apps";
+import Apps from "../Pages/Allapp";
 import Install from "../Pages/Install";
+import ErrorPage from "../Pages/ErrorPage";
 
 const router = createBrowserRouter([
   {
     path: "/",
-    element: <MainLayout />, 
+    element: <MainLayout />,
+    errorElement: <ErrorPage />,  
     children: [
       {
-        path: "/home",
+            path: "Home",
         element: <Home />,
+        loader: () => fetch("./Appdata.json"),
+      },
+      {
+        path: "apps",
+        element: <Apps />,
+        loader: () => fetch("./Appdata.json")
        
       },
       {
-        path: "/apps",
-        element: <Apps />,
-      },
-      {
-        path: "/installation",
+        path: "installation",
         element: <Install />,
       },
     ],
