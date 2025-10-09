@@ -1,24 +1,45 @@
 import React from 'react';
-
+import { useNavigate } from 'react-router-dom';
+import di from '../asset1/dl.png'
+import si from '../asset1/si.png'
 const AppCard = ({ app }) => {
-  if (!app) return null; 
+  const navigate = useNavigate();
+ 
+  if (!app) return null;
 
-  const { image, title, ratingAvg, downloads } = app;
+  const { image, title, ratingAvg, downloads, id } = app;
+
+  const handleCardClick = () => {
+    navigate(`/app/${id}`);
+  };
 
   return (
-    <div className=" bg-base-100  rounded-3xl hover:scale-105 transition ease-in-out p-[16px]  shadow-sm">
-      <figure className='h-[280px] mb-2 overflow-hidden'>
-        <img src={image} alt={title} className="rounded-xl w-full object-cover" />
+    <div
+      onClick={handleCardClick}
+      className="cursor-pointer bg-base-100 rounded-3xl  transition ease-in-out p-4 "
+    >
+      <figure className="h-[200px] mb-2 overflow-hidden">
+        <img
+          src={image.replace('../../public')}
+          alt={title}
+          className="rounded-xl w-full object-cover"
+        />
       </figure>
-      
-        <h2 className="mb-2 font-medium ">{title}</h2>
 
-        <div className=" flex justify-between">
-          <button className="btn p-1 text-[#FF8811] bg-[#FFF0E1] gap-1 rounded-xl min-w-[54px] min-h-[30px]">⭐ {ratingAvg}</button>
-          <button className="btn p-1 text-[#00D390] bg-[#F1F5E8] gap-1 rounded-xl min-w-[54px] min-h-[30px]">⬇ {downloads}M</button>
-        </div>
+      <h2 className="mb-4 font-medium">{title}</h2>
+
+      <div className="flex justify-between mb-2">
+        <button className="btn p-1 text-[#FF8811] bg-[#FFF0E1] gap-1 rounded-lg min-w-[100px] min-h-[30px] flex items-center justify-center">
+  <img src={di} alt="star" className="w-4 h-4" />
+  <span>{ratingAvg}</span>
+</button>
+        <button className="btn p-1 text-[#00D390] bg-[#F1F5E8] gap-1 rounded-lg min-w-[100px] min-h-[30px] flex items-center justify-center">
+  <img src={si} alt="download" className="w-4 h-4" />
+  <span>{downloads}M</span>
+</button>
+
       </div>
-    
+    </div>
   );
 };
 

@@ -24,7 +24,7 @@ const Home = () => {
         ))}
       </div>
       <div className="text-center justify-center mt-6 py-6">
-        <Link to='apps' className='btn text-white w-[145px] p-2  bg-linear-to-bl from-violet-500 to-fuchsia-500'>Show All</Link>
+        <Link to='/apps' className='btn text-white w-[145px] p-2  bg-linear-to-bl from-violet-500 to-fuchsia-500'>Show All</Link>
       </div>
     </div>
 
