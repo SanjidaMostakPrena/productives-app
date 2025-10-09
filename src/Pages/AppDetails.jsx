@@ -15,7 +15,7 @@ const AppDetails = () => {
   const currentApp = appCards.find(app => app.id === parseInt(id));
   if (!currentApp) return <div className="p-4 text-center">App not found</div>;
 
-  const { title, image, description, downloads, reviews, ratingAvg, ratings, size } = currentApp;
+  const { title, image, description, downloads, reviews, ratingAvg, ratings } = currentApp;
   const maxCount = Math.max(...ratings.map(r => r.count));
   const calculateBarWidth = (count) => `${(count / maxCount) * 100}%`;
 
@@ -75,8 +75,7 @@ const AppDetails = () => {
           <button
             onClick={handleAddToInstall}
             className="mt-4 btn bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-6 rounded-xl transition duration-200"
-          >
-            Install | {size}
+          >Install Now
           </button>
         </div>
       </div>
